@@ -1,9 +1,15 @@
 Welcome to the best ADS's team reverse engineering project!
 
-#[Analysis](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)
+#[Analysis and Overview](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)
+In order to be able to understand how this system works and what patterns and styles have been used during its development, we will first be doing a quick analysis and overview of the systems features and project structure.
 
-#[Architectural Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md)
+#[Architecture]()
 
-#[Architectural Styles](https://github.com/Malafas/OpenRA/blob/bleed/ADS/STYLE.md)
+This system's architectural analysis will be based on three main aspects:
+* It's [**architecture patterns**](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md);
+* It's [**architectural styles**](https://github.com/Malafas/OpenRA/blob/bleed/ADS/STYLE.md);
+* The systems [**"4 + 1" view model**](), which describes its developments, logical, physical and processes views; as well as its scenarios.
 
 #[Design Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)
+
+Finally, the main design aspect that will be evaluated in this project, is going to be its [**design patterns**](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)
