@@ -1,4 +1,4 @@
-Welcome to the best ADS's team reverse engineering project!
+Welcome!
 
 #[Analysis and Overview](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)
 In order to be able to understand how this system works and what patterns and styles have been used during its development, we will first be doing a quick analysis and overview of the systems features and project structure.
