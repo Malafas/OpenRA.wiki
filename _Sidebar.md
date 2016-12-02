@@ -1,6 +1,6 @@
-1. [Analysis and Overview](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)
+**1. [Analysis and Overview](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)**
 
-2. [Architecture]()
+**2. [Architecture]()**
 
 2.1. [Architectural Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md)
 
@@ -18,6 +18,6 @@
 
 2.3.5. [Scenarios](https://github.com/Malafas/OpenRA/blob/bleed/ADS/4+1/SCENARIOS.md)
 
-3. [Design]()
+**3. [Design]()**
 
 3.1. [Design Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)
