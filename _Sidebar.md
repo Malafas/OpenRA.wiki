@@ -1,0 +1,7 @@
+#[Analysis and Overview](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ANALYSIS.md)
+#[Architecture]()
+##[Architectural Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md)
+##[Architectural Styles](https://github.com/Malafas/OpenRA/blob/bleed/ADS/STYLE.md)
+##[4+1 View Model](https://github.com/Malafas/OpenRA/blob/bleed/ADS/4+1.md)
+#[Design]()
+##[Design Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)
