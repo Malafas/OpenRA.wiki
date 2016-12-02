@@ -2,11 +2,11 @@
 
 **2. [Architecture]()**
 
-2.1. [Architectural Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md)
+**2.1. [Architectural Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/ARCHITECTURE.md)**
 
-2.2. [Architectural Styles](https://github.com/Malafas/OpenRA/blob/bleed/ADS/STYLE.md)
+**2.2. [Architectural Styles](https://github.com/Malafas/OpenRA/blob/bleed/ADS/STYLE.md)**
 
-2.3. [4+1 View Model](https://github.com/Malafas/OpenRA/blob/bleed/ADS/4+1.md)
+**2.3. [4+1 View Model](https://github.com/Malafas/OpenRA/blob/bleed/ADS/4+1.md)**
 
 2.3.1. [Development View](https://github.com/Malafas/OpenRA/blob/bleed/ADS/4+1/DEVELOPMENT_VIEW.md)
 
@@ -20,4 +20,4 @@
 
 **3. [Design]()**
 
-3.1. [Design Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)
+**3.1. [Design Patterns](https://github.com/Malafas/OpenRA/blob/bleed/ADS/DESIGN.md)**
